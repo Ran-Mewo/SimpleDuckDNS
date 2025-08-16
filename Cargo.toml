@@ -1,0 +1,10 @@
+[package]
+name = "SimpleDuckDNS"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.99"
+pico-args = "0.5.0"
+# Slim reqwest to rustls+blocking only, no cookies, gzip, etc.
+reqwest = { version = "0.12.23", default-features = false, features = ["rustls-tls", "blocking"] }
